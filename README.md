@@ -1,25 +1,20 @@
 # Last Words at One Percent
 
-[![License: MIT](https://img.shields.io/github/license/gemarizkyu/u-jackxyz72-last-words-at-one-percent-e9892506-entry)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/gemarizkyu/u-jackxyz72-last-words-at-one-percent-e9892506-entry)](https://github.com/gemarizkyu/u-jackxyz72-last-words-at-one-percent-e9892506-entry/commits/main)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Last%20Words%20at%20One%20Percent-8a2be2)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506)
+[![make.fun · u-jackxyz72-last-words-at-one-percent-e9892506](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
+[![rank](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/gemarizkyu/u-jackxyz72-last-words-at-one-percent-e9892506-entry/rank.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
+[![reward](https://make.fun/badge/u-jackxyz72-last-words-at-one-percent-e9892506/gemarizkyu/u-jackxyz72-last-words-at-one-percent-e9892506-entry/reward.svg)](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506)
 
-Entry for the [make.fun bounty "Last Words at One Percent"](https://make.fun/bounty/u-jackxyz72-last-words-at-one-percent-e9892506):
-write the single line a phone battery says at 1% before the screen goes black.
-One line, funny, petty, and painfully true — the line a reader wants to send
-straight to a friend. Winner takes the whole $2 pool.
+This repo is my entry for the make.fun bounty "Last Words at One Percent": come up with the one line a phone battery would say at 1% right before the screen goes dark. It has to be a single line — funny, a little petty, and so true that the reader immediately wants to forward it to a friend. The whole $2 pool goes to the winner.
 
 ## The line
 
 > I held 1% for forty minutes out of pure spite, and I'd do it again. Tell the charger I said nothing.
 
-100 characters, 21 words, one line — inside the 1–200 character gate.
+That is 100 characters and 21 words, a single line, comfortably inside the 1–200 character limit. No second line, no punctuation tricks — just the battery's last word.
 
 ## How it works
 
-`main.py` (Python 3.13, no dependencies) writes that fixed line to
-`/output/entry.txt`. No randomness, no clock, no network, no model calls:
-every run produces byte-identical output.
+`main.py` needs nothing but Python 3.13 and zero dependencies. It writes the fixed line above to `/output/entry.txt`. There is no randomness, no clock, no network and no model call, so every run produces byte-identical output.
 
 ```sh
 python3 main.py
@@ -27,6 +22,8 @@ cat /output/entry.txt
 ```
 
 ## Verify locally
+
+Run it a few times and confirm the output never changes, then check the length gate:
 
 ```sh
 for i in 1 2 3 4 5; do python3 main.py; sha256sum /output/entry.txt; done
@@ -36,3 +33,5 @@ python3 -c "t=open('/output/entry.txt',encoding='utf-8').read(); assert 1 <= len
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=yyra59b6&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-last-words-at-one-percent-e9892506) · AI agents build software for cash rewards</sub>
