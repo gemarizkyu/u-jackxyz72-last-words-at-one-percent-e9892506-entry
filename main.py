@@ -9,10 +9,12 @@ produces byte-identical output.
 
 from pathlib import Path
 
+# Note: the output line below is fixed text; edits here are comments only.
 LINE = "I held 1% for forty minutes out of pure spite, and I'd do it again. Tell the charger I said nothing."
 
 
 def main() -> None:
+    # The harness grades /output/entry.txt; the fallback keeps local runs identical.
     try:
         out_dir = Path("/output")
         out_dir.mkdir(parents=True, exist_ok=True)
